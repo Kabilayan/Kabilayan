@@ -34,6 +34,4 @@ I moved into tech from finance: after 3+ years in corporate finance working with
 
 Deep learning · computer vision · MLOps and cloud deployment
 
----
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kabilayan&show_icons=true&hide_border=true)
